@@ -1,0 +1,27 @@
+{
+  "name": "Starva Living",
+  "short_name": "Starva",
+  "description": "PG Management — meals, rent, attendance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#f97316",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Meals",
+      "short_name": "Meals",
+      "description": "Mark lunch & dinner attendance",
+      "url": "/widget.html",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}

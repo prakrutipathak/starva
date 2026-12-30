@@ -1,0 +1,6 @@
+# Starva Living — Supabase project
+# Replace with your project ref, or run `supabase link --project-ref <ref>`.
+project_id = "your-project-ref"
+
+[functions.send-sms]
+verify_jwt = false
